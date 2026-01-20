@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+streamlit
+extra-streamlit-components
+streamlit-autorefresh
+requests
